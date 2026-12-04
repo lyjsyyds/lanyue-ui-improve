@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Lanyue UI Improve",
+    "description": "Puts a dark ringed button on the sidebar section label (WorkSpaces / Sessions) and folds or unfolds the workspace and grouped-session list beneath it. The folded state is remembered per browser; opening sidebar search reveals the list again."
+  }
+}
